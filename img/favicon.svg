@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 -3.5 112 112">
+  <defs>
+    <mask id="cut-teal" maskUnits="userSpaceOnUse" x="0" y="-10" width="120" height="130">
+      <rect y="-10" width="120" height="130" fill="#fff"/>
+      <rect x="85" y="35.5" width="10" height="19" fill="#000"/>
+    </mask>
+    <mask id="cut-charcoal" maskUnits="userSpaceOnUse" x="0" y="-10" width="120" height="130">
+      <rect y="-10" width="120" height="130" fill="#fff"/>
+      <rect x="25" y="50.5" width="10" height="19" fill="#000"/>
+    </mask>
+  </defs>
+  <g fill="none" stroke-width="11" stroke-linecap="round">
+    <path d="M10 30H75A15 15 0 0 1 75 60H10" stroke="#35a7c8" mask="url(#cut-teal)"/>
+    <path d="M110 45H45A15 15 0 0 0 45 75H110" stroke="#2a2f38" mask="url(#cut-charcoal)"/>
+  </g>
+</svg>
