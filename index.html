@@ -3,59 +3,112 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bonded Labs</title>
+    <title>Bonded Labs: Software that brings people together</title>
     <meta
       name="description"
-      content="Bonded Labs — a solo software studio building useful tools and applications."
+      content="Bonded Labs is an independent studio building things people actually want to use: for friends, fans, and families."
     />
-    <link rel="icon" href="img/favicon.ico" />
-    <link rel="stylesheet" href="css/style.css" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bondedlabs.org/" />
+    <meta property="og:title" content="Bonded Labs: Software that brings people together" />
+    <meta
+      property="og:description"
+      content="An independent studio building things people actually want to use: for friends, fans, and families."
+    />
+    <meta property="og:image" content="https://bondedlabs.org/img/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/img/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/style.css" />
   </head>
   <body>
-    <div class="container">
-      <header>
-        <img
-          src="img/bondedlabs_transparent.png"
-          alt="Bonded Labs"
-          class="site-logo"
-        />
+    <div class="hero-band">
+      <div class="blob blob-peach" aria-hidden="true"></div>
+      <div class="blob blob-sky" aria-hidden="true"></div>
+
+      <header class="site-header wrap">
+        <a href="/" class="brand">
+          <img src="/img/logo-mark.svg" alt="" />
+          <span>bonded labs</span>
+        </a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="#products" class="nav-optional">Products</a>
+          <a href="#beliefs" class="nav-optional">What we believe</a>
+          <a href="mailto:support@bondedlabs.org">Contact</a>
+        </nav>
       </header>
 
-      <section class="hero">
-        <p class="tagline">A lab for every idea worth building.</p>
-        <p class="description">
-          Bonded Labs is a one-person software studio. See what I've been
-          cooking up. Based out of Chicago.
+      <section class="hero wrap">
+        <h1>We make apps that bring people <em>together.</em></h1>
+        <p>
+          Bonded Labs is an independent studio building things people actually
+          want to use: for friends, fans, and families.
         </p>
+        <a href="#products" class="button">See what we're building &darr;</a>
       </section>
+    </div>
 
-      <section class="projects">
-        <h2>Projects</h2>
-        <div class="project-grid">
-          <div class="project-card">
+    <main>
+      <section class="products wrap" id="products">
+        <p class="eyebrow">Products</p>
+        <h2 class="section-title">What we're working on</h2>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-top">
+              <div class="product-tile" aria-hidden="true">W</div>
+              <span class="pill">Launching spring 2027</span>
+            </div>
             <h3>wHub</h3>
             <p>
-              A fantasy app built for WNBA fans — draft your squad, track your
-              players, and compete with friends all season long.
+              Fantasy basketball built for WNBA fans. Draft with your friends,
+              follow your players all season, and keep the group chat lively.
             </p>
-            <span class="arrow">Coming soon</span>
-          </div>
-          <div class="project-card">
+          </article>
+          <article class="product-card is-teal">
+            <div class="product-top">
+              <div class="product-tile" aria-hidden="true">H</div>
+              <span class="pill">Coming late 2027</span>
+            </div>
             <h3>Honore HQ</h3>
             <p>
-              Software to help you stay on top of your household — chores, maintenance, and everything in between.
+              A shared home base for your household. Chores, upkeep, and
+              everything in between, so everyone's on the same page.
             </p>
-            <span class="arrow">Incubating</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="dark-band">
+      <section class="beliefs wrap" id="beliefs">
+        <p class="eyebrow">What we believe</p>
+        <h2 class="section-title">Technology should pull people closer, not replace them.</h2>
+        <div class="belief-grid">
+          <div>
+            <h3>Built for everyone</h3>
+            <p>From your league to your household, we make software anyone can pick up and share with the people around them.</p>
+          </div>
+          <div>
+            <h3>Things people want</h3>
+            <p>We only build what we'd use ourselves, and we listen to the people using it.</p>
+          </div>
+          <div>
+            <h3>People first</h3>
+            <p>Your data stays yours. We don't sell it, and we don't play growth-hack games.</p>
           </div>
         </div>
       </section>
 
-      <footer>
-        <span>&copy; 2026 Bonded Labs LLC</span>
+      <footer class="site-footer wrap">
+        <span>&copy; 2026 Bonded Labs LLC &middot; Chicago, IL</span>
         <span class="footer-links">
           <a href="/privacy.html">Privacy</a>
           <a href="/terms.html">Terms</a>
-          <a href="mailto:support@bondedlabs.org">Contact Us</a>
+          <a href="mailto:support@bondedlabs.org">support@bondedlabs.org</a>
         </span>
       </footer>
     </div>
