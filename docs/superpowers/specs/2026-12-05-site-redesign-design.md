@@ -53,7 +53,7 @@ Considered:
    - **Honore HQ** (teal tile, "H"), status "Coming late 2027": "A shared home base for your household. Chores, upkeep, and everything in between, so everyone's on the same page."
 4. **What we believe:** a charcoal band with a rounded top edge.
    - Heading: "Technology should pull people closer, not replace them."
-   - **Built for groups:** "We design for the crew, the league, the household, not just one person on a screen."
+   - **Built for everyone:** "From your league to your household, we make software anyone can pick up and share with the people around them."
    - **Things people want:** "We only build what we'd use ourselves, and we listen to the people using it."
    - **People first:** "Your data stays yours. We don't sell it, and we don't play growth-hack games."
 5. **Footer** (on the same charcoal background): "© 2026 Bonded Labs LLC · Chicago, IL", followed by links to Privacy, Terms, and support@bondedlabs.org.
