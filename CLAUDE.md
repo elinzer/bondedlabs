@@ -19,7 +19,7 @@ Marketing/landing site for Bonded Labs LLC — a solo software studio. Hosted on
 
 ## Key Details
 - Contact email: `support@bondedlabs.org`
-- Current projects listed: Fantasy Friend (live at fantasyfriend.online), Home Management App (incubating)
+- Current projects listed: wHub (WNBA fantasy app, "w" pronounced "dub"; coming soon), Honore HQ (home management app, incubating)
 - Refund policy defers to individual product sites
 - Favicon and logo are shared across all three pages
 - Privacy/terms pages link back to home via the logo
